@@ -204,6 +204,10 @@
   }
   #loading { position: absolute; inset: 0; background: #05060d; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: opacity .5s; z-index: 5; }
   #loading.done { opacity: 0; pointer-events: none; }
+  /* takedown movie: letterbox bars slide in */
+  body::before, body::after { content: ''; position: fixed; left: 0; right: 0; height: 0; background: #000; z-index: 4; transition: height .35s ease; pointer-events: none; }
+  body::before { top: 0; } body::after { bottom: 0; }
+  body.cine::before, body.cine::after { height: 8vh; }
   #loading.done > * { opacity: 0; } /* only the black fades out, so the title never shows twice over the menu */
 </style>
 </head>
