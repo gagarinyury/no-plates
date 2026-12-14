@@ -204,6 +204,7 @@
   }
   #loading { position: absolute; inset: 0; background: #05060d; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: opacity .5s; z-index: 5; }
   #loading.done { opacity: 0; pointer-events: none; }
+  #loading.done > * { opacity: 0; } /* only the black fades out, so the title never shows twice over the menu */
 </style>
 </head>
 <body>
